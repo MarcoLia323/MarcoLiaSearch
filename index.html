@@ -350,7 +350,7 @@ footer p { margin:5px; }
 
 /* Newsletter feature */
 .newsletter { margin-top:24px; margin-bottom:0; scroll-margin-top:85px; }
-.newsletter-panel { display:grid; grid-template-columns:minmax(0,1fr) minmax(180px, .36fr); align-items:center; gap:24px; padding:30px; border:1px solid var(--border); border-left:3px solid var(--gold); background:linear-gradient(120deg,#10223b,#10182b); border-radius:4px; }
+.newsletter-panel { display:grid; grid-template-columns:minmax(0,1fr); align-items:center; gap:24px; padding:30px; border:1px solid var(--border); border-left:3px solid var(--gold); background:linear-gradient(120deg,#10223b,#10182b); border-radius:4px; }
 .newsletter-panel h2 { margin:0 0 12px; color:white; }
 .newsletter-panel p { margin-bottom:12px; }
 .newsletter-action { display:flex; flex-direction:column; gap:10px; align-items:stretch; text-align:center; }
@@ -359,6 +359,15 @@ footer p { margin:5px; }
 @media(max-width:1100px) { .newsletter-panel { grid-template-columns:minmax(0,1fr); } .newsletter-action { align-items:flex-start; text-align:left; } }
 @media(max-width:900px) { .newsletter-panel { padding:22px 18px; gap:12px; } .newsletter-action { align-items:stretch; text-align:center; } .newsletter-action .btn { width:100%; min-height:48px; } .newsletter { margin-top:18px; } .newsletter-panel h2 { font-size:clamp(1.55rem,5vw,2rem); } .mobile-header > a { min-width:0; } .mobile-controls { flex-shrink:0; } }
 @media(max-width:360px) { .newsletter-panel { padding:16px; } }
+
+/* Newsletter subscription platforms */
+.newsletter-action .subscription-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; width:100%; }
+.newsletter-action .btn { display:flex; align-items:center; justify-content:center; min-height:48px; padding:12px 14px; font-size:1rem; line-height:1.35; letter-spacing:0; white-space:normal; }
+.newsletter-action .btn-linkedin { background:#0A66C2; color:#fff; }
+.newsletter-action .btn-substack { background:#FF6719; color:#111; }
+.newsletter-action small { display:block; width:100%; text-align:left; }
+.newsletter-action .btn:focus-visible { outline:3px solid #f3e5ab; outline-offset:3px; }
+@media(max-width:600px) { .newsletter-action .subscription-options { grid-template-columns:minmax(0,1fr); } .newsletter-action small { text-align:center; } }
 </style>
 </head>
 
@@ -489,11 +498,14 @@ footer p { margin:5px; }
         <span class="small-label">THE NEWSLETTER BY MARCO LIA</span>
         <h2 id="newsletter-title" lang="en">Behind the Shortlist</h2>
         <p>Recruitment, hiring and modern work from a recruiter who believes people should never feel like numbers.</p>
-        <p><strong>First issue: 9 December 2026</strong> · Published every two weeks on LinkedIn.</p>
+        <p><strong>First issue: 9 December 2026</strong> · Published every two weeks. Choose your preferred platform below.</p>
       </div>
       <div class="newsletter-action">
-        <a class="btn btn-outline" href="https://www.linkedin.com/newsletters/behind-the-shortlist-7529137265407836160" target="_blank" rel="noopener noreferrer">Subscribe on LinkedIn ↗</a>
-        <small>A LinkedIn account is required.</small>
+        <div class="subscription-options">
+          <a class="btn btn-linkedin" href="https://www.linkedin.com/newsletters/behind-the-shortlist-7529137265407836160" target="_blank" rel="noopener noreferrer">Subscribe on LinkedIn ↗</a>
+          <a class="btn btn-substack" href="https://marcol323.substack.com/" target="_blank" rel="noopener noreferrer">Subscribe on Substack ↗</a>
+        </div>
+        <small>No LinkedIn account? Subscribe on Substack to receive the newsletter directly by email.</small>
       </div>
     </div>
   </section>
@@ -634,11 +646,14 @@ footer p { margin:5px; }
         <span class="small-label">LA NEWSLETTER DI MARCO LIA</span>
         <h2 id="newsletter-title-it" lang="en">Behind the Shortlist</h2>
         <p>Recruitment, selezione e mondo del lavoro: il punto di vista di un recruiter convinto che le persone non debbano mai sentirsi numeri.</p>
-        <p><strong>Prima uscita: 9 dicembre 2026</strong> · Ogni due settimane su LinkedIn.</p>
+        <p><strong>Prima uscita: 9 dicembre 2026</strong> · Pubblicata ogni due settimane. Scegli la piattaforma che preferisci.</p>
       </div>
       <div class="newsletter-action">
-        <a class="btn btn-outline" href="https://www.linkedin.com/newsletters/behind-the-shortlist-7529137265407836160" target="_blank" rel="noopener noreferrer">Iscriviti su LinkedIn ↗</a>
-        <small>È necessario un account LinkedIn.</small>
+        <div class="subscription-options">
+          <a class="btn btn-linkedin" href="https://www.linkedin.com/newsletters/behind-the-shortlist-7529137265407836160" target="_blank" rel="noopener noreferrer">Iscriviti su LinkedIn ↗</a>
+          <a class="btn btn-substack" href="https://marcol323.substack.com/" target="_blank" rel="noopener noreferrer">Iscriviti su Substack ↗</a>
+        </div>
+        <small>Non hai un account LinkedIn? Iscriviti su Substack per ricevere la newsletter direttamente via email.</small>
       </div>
     </div>
   </section>
